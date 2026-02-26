@@ -6,17 +6,11 @@
 ##
 
 CC		=	epiclang
-CFLAGS		=	-g
+CFLAGS		=	-g -Wall -Werror -Wextra
 CPPFLAGS	=	-Iinclude
 
 NAME	=	mysh
 SRC	=	src/main.c	\
-		src/minor_funct.c	\
-		src/exec.c	\
-		src/change_dir.c	\
-		src/tab_fct.c	\
-		src/env.c	\
-		src/unsetenv.c	\
 
 OBJ	=	$(SRC:%.c=%.o)
 
